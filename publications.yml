@@ -698,6 +698,29 @@ publications:
   links: {}
   oa_url: https://arxiv.org/abs/2608.19902
   citation: 'Chen Z, Lu N, Li X, Ricard JA, Ju C, Wang HH, Kindermann C, Mumford JA, Dillmann S, Kent J, de la Vega A, Koyejo S, Calhoun VD, Buckholtz JW, Zhou JH, Bollmann S, Poldrack RA. [Bringing analytic rigor to agentic AI for science: The Brain Researcher platform for neuroimaging data analysis](https://doi.org/10.48550/arxiv.2608.19902). arXiv (preprint).'
+- doi: 10.64898/2026.11.24.769029
+  title: Automated neuroimaging meta-analysis through LLM-guided selection improves recovery of published spatial patterns
+  year: 2026
+  publication_date: '2026-11-26'
+  publication_name: bioRxiv (Cold Spring Harbor Laboratory)
+  publication_type: preprint
+  is_preprint: true
+  volume: null
+  page_range: null
+  authors:
+  - name: Vega, Alejandro de la
+  - name: Kent, James D.
+  - name: Yang, Anthony
+  - name: Nichols, Thomas E.
+  - name: Poline, Jean-Baptiste
+  - name: Bottenhorn, Katherine L.
+  - name: Chen, Zijao
+  - name: Poldrack, Russell A.
+  - name: Laird, Angela R.
+  identifiers: {}
+  links: {}
+  oa_url: https://doi.org/10.64898/2026.11.24.769029
+  citation: de la Vega A, Kent JD, Yang A, Nichols TE, Poline JB, Bottenhorn KL, Chen Z, Poldrack RA, Laird AR. [Automated neuroimaging meta-analysis through LLM-guided selection improves recovery of published spatial patterns](https://doi.org/10.64898/2026.11.24.769029). bioRxiv (Cold Spring Harbor Laboratory) (preprint).
 - doi: 10.1177/0271678x261490245
   title: 'Building an open infrastructure for molecular neuroimaging: Standards and tools from the OpenNeuroPET initiative'
   year: 2026
