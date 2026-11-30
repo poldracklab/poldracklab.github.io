@@ -663,6 +663,7 @@ publications:
   - name: Finn, Emily S.
   identifiers:
     pmid: '43051149'
+    pmcid: PMC13782753
   links: {}
   oa_url: https://doi.org/10.1016/j.cmet.2026.10.018
   citation: Burger KS, Shearrer GE, Papantoni A, Sadler JR, Mumford J, Small DM, Poldrack RA, Finn ES. [Repeated sugar exposure reshapes cue-potentiated motivation without a detectable change in explicit valuation](https://doi.org/10.1016/j.cmet.2026.10.018). Cell Metabolism.
@@ -781,7 +782,7 @@ publications:
     pmid: '42115402'
     pmcid: PMC11526949
   links: {}
-  oa_url: https://doi.org/10.1101/2024.10.21.619532
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/11526949
   citation: Hagen MP, Provins C, MacNicol E, Li JK, Gomez T, Garcia M, Seeley SH, Legarreta JH, Norgaard M, Bissett PG, Poldrack RA, Rokem A, Esteban O. [Quality assessment and control of unprocessed anatomical, functional and diffusion MRI of the human brain using MRIQC.](https://doi.org/10.1038/s41596-026-01352-y) Nat Protoc, *21*, 4606-4634.
 - doi: 10.1162/imag.a.1144
   title: Assessing metadata privacy in neuroimaging.
@@ -2496,7 +2497,7 @@ publications:
   publication_type: journal-article
   is_preprint: false
   volume: '13'
-  page_range: null
+  page_range: RP98351
   authors:
   - name: Jaffe PI
   - name: Santiago-Reyes GX
@@ -2507,8 +2508,8 @@ publications:
     pmid: '40019474'
     pmcid: PMC11870652
   links: {}
-  oa_url: https://doi.org/10.7554/elife.98351.2
-  citation: Jaffe PI, Santiago-Reyes GX, Schafer RJ, Bissett PG, Poldrack RA. [An image-computable model of speeded decision-making.](https://doi.org/10.7554/elife.98351) Elife, *13*.
+  oa_url: https://doi.org/10.7554/elife.98351.3
+  citation: Jaffe PI, Santiago-Reyes GX, Schafer RJ, Bissett PG, Poldrack RA. [An image-computable model of speeded decision-making.](https://doi.org/10.7554/elife.98351) Elife, *13*, RP98351.
 - doi: 10.1162/imag_a_00508
   title: Can I have your data? Recommendations and practical tips for sharing neuroimaging data upon a direct personal request
   year: 2025
@@ -2925,7 +2926,7 @@ publications:
     pmid: '39242922'
     pmcid: PMC11525976
   links: {}
-  oa_url: https://doi.org/10.31234/osf.io/7wqfx
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11525976/
   citation: 'Ekhtiari H, Zare-Bidoky M, Sangchooli A, Valyan A, Abi-Dargham A, Cannon DM, Carter CS, Garavan H, George TP, Ghobadi-Azbari P, Juchem C, Krystal JH, Nichols TE, Öngür D, Pernet CR, Poldrack RA, Thompson PM, Paulus MP. [Reporting checklists in neuroimaging: promoting transparency, replicability, and reproducibility.](https://doi.org/10.1038/s41386-024-01973-5) Neuropsychopharmacology, *50*, 67-84.'
 - doi: 10.1038/s41592-024-02237-2
   title: 'brainlife.io: a decentralized and open-source cloud platform to support neuroscience research.'
@@ -3844,7 +3845,7 @@ publications:
     - type: Data
       url: https://neurovault.org/collections/13656
       title: ''
-  oa_url: https://doi.org/10.1101/2023.02.15.528677
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13689935/
   citation: Mumford JA, Bissett PG, Jones HM, Shim S, Rios JAH, Poldrack RA. [The response time paradox in functional magnetic resonance imaging analyses](https://doi.org/10.1038/s41562-023-01760-0). Nature Human Behaviour, *8*, 349-360.
 - doi: 10.1007/s12021-023-09621-x
   title: On the Long-term Archiving of Research Data
@@ -4097,7 +4098,7 @@ publications:
     pmid: '35689029'
     pmcid: PMC10548890
   links: {}
-  oa_url: https://doi.org/10.1101/2021.05.20.444998
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/10548890
   citation: 'Adebimpe A, Bertolero M, Dolui S, Cieslak M, Murtha K, Baller EB, Boeve B, Boxer A, Butler ER, Cook P, ..., Oathes DJ. [ASLPrep: a platform for processing of arterial spin labeled MRI and quantification of regional brain perfusion.](https://doi.org/10.1038/s41592-022-01458-7) Nature Methods, *19*, 683-686.'
 - doi: 10.1177/09637214221121753
   title: 'Estimating the Time to Do Nothing: Toward Next-Generation Models of Response Inhibition'
@@ -4551,7 +4552,7 @@ publications:
     - type: Data
       url: http://github.com/ehbeam/neuro-knowledge-engine
       title: ''
-  oa_url: https://doi.org/10.1101/701540
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8761068/
   citation: Beam E, Potts C, Poldrack RA, Etkin A. [A data-driven framework for mapping domains of human neurobiology](https://doi.org/10.1038/s41593-021-00948-9). Nature Neuroscience, *24*, 1733-1744.
 - doi: 10.1126/sciadv.abf4355
   title: Severe violations of independence in response inhibition tasks
@@ -5056,7 +5057,7 @@ publications:
     pmid: '34737528'
     pmcid: PMC8562472
   links: {}
-  oa_url: https://doi.org/10.31234/osf.io/bau2e
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8562472/
   citation: McNeish D, Mackinnon DP, Marsch LA, Poldrack RA. [Measurement in Intensive Longitudinal Data.](https://doi.org/10.1080/10705511.2021.1915788) Structural Equation Modeling, *28*, 807-822.
 - doi: 10.1016/j.cobeha.2020.10.008
   title: 'Diving into the deep end: a personal reflection on the MyConnectome study'
@@ -5382,7 +5383,7 @@ publications:
     pmid: '32483374'
     pmcid: PMC7771346
   links: {}
-  oa_url: https://doi.org/10.1038/s41586-020-2314-9
+  oa_url: https://scholarlypublications.universiteitleiden.nl/handle/1887/3185094
   citation: Botvinik-Nezer R, Holzmeister F, Camerer CF, Dreber A, Huber J, Johannesson M, Kirchler M, Iwanir R, Mumford JA, Adcock RA, ..., Kong XZ. [Variability in the analysis of a single neuroimaging dataset by many teams.](https://doi.org/10.1038/s41586-020-2314-9) Nature, *582*, 84-88.
 - doi: 10.1016/j.neuroimage.2020.116699
   title: Disambiguating the role of blood flow and global signal with partial information decomposition
@@ -5470,7 +5471,7 @@ publications:
     pmid: '32514178'
     pmcid: PMC7404612
   links: {}
-  oa_url: https://doi.org/10.1101/694364
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7404612/
   citation: Esteban O, Ciric R, Finc K, Blair RW, Markiewicz CJ, Moodie CA, Kent JD, Goncalves M, DuPre E, Gomez DEP, ..., Gorgolewski KJ. [Analysis of task-based functional MRI data preprocessed with fMRIPrep.](https://doi.org/10.1038/s41596-020-0327-3) Nature Protocols, *15*, 2186-2202.
 - doi: 10.1109/isbi45749.2020.9098466
   title: Software Tool to Read, Represent, Manipulate, and Apply N-Dimensional Spatial Transforms
@@ -5724,7 +5725,7 @@ publications:
     - type: Data
       url: https://openneuro.org/datasets/ds001167/versions/00002
       title: ''
-  oa_url: https://doi.org/10.1101/357327
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/6289638
   citation: Aridan N, Malecek NJ, Poldrack RA, Schonberg T. [Neural correlates of effort-based valuation with prospective choices](https://doi.org/10.1016/j.neuroimage.2018.10.051). NeuroImage, *185*, 446-454.
 - doi: 10.1038/s41597-019-0113-7
   title: fMRI data of mixed gambles from the Neuroimaging Analysis Replication and Prediction Study
@@ -6081,7 +6082,7 @@ publications:
     pmid: '30532080'
     pmcid: PMC6319393
   links: {}
-  oa_url: https://doi.org/10.1101/306951
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/6319393
   citation: 'Esteban O, Markiewicz CJ, Blair RW, Moodie CA, Isik AI, Erramuzpe A, Kent JD, Goncalves M, DuPre E, Snyder M, Oya H, Ghosh SS, Wright J, Durnez J, Poldrack RA, Gorgolewski KJ. [fMRIPrep: a robust preprocessing pipeline for functional MRI](https://doi.org/10.1038/s41592-018-0235-4). Nature Methods, *16*, 111-116.'
 - doi: 10.1016/j.biopsych.2019.06.013
   title: Somatosensory-Motor Dysconnectivity Spans Multiple Transdiagnostic Dimensions of Psychopathology
@@ -6130,7 +6131,7 @@ publications:
     - type: Data
       url: https://openneuro.org/datasets/ds002105/versions/1.1.0
       title: ''
-  oa_url: https://doi.org/10.1101/423509
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8312478/
   citation: King M, Hernandez-Castillo CR, Poldrack RA, Ivry RB, Diedrichsen J. [Functional boundaries in the human cerebellum revealed by a multi-domain task battery](https://doi.org/10.1038/s41593-019-0436-x). Nature Neuroscience, *22*, 1371-1378.
 - doi: 10.1016/j.ajhg.2019.06.012
   title: Pleiotropic Meta-Analysis of Cognition, Education, and Schizophrenia Differentiates Roles of Early Neurodevelopmental and Adult Synaptic Pathways
@@ -6268,7 +6269,7 @@ publications:
     pmid: '32440654'
     pmcid: PMC7241435
   links: {}
-  oa_url: https://doi.org/10.31234/osf.io/q3rnx
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7241435/
   citation: Poldrack RA, Feingold F, Frank MJ, Gleeson P, de Hollander G, Huys QJM, Love BC, Markiewicz CJ, Moran R, Ritter P, Rogers TT, Turner BM, Yarkoni T, Zhan M, Cohen JD. [The Importance of Standards for Sharing of Computational Models and Data](https://doi.org/10.1007/s42113-019-00062-x). Computational Brain and Behavior, *2*, 229-232.
 - doi: 10.1146/annurev-biodatasci-072018-021237
   title: Computational and Informatic Advances for Reproducible Data Analysis in Neuroimaging
@@ -7237,7 +7238,7 @@ publications:
     pmid: '29942086'
     pmcid: PMC6411041
   links: {}
-  oa_url: https://doi.org/10.1038/s41588-018-0152-6
+  oa_url: https://www.research.ed.ac.uk/files/65079776/SavageEtalNG2018GenomeWideAssociation.pdf
   citation: Savage JE, Jansen PR, Stringer S, Watanabe K, Bryois J, De Leeuw CA, Nagel M, Awasthi S, Barr PB, Coleman JRI, ..., Christiansen L. [Genome-wide association meta-analysis in 269,867 individuals identifies new genetic and functional links to intelligence](https://doi.org/10.1038/s41588-018-0152-6). Nature Genetics, *50*, 912-919.
 - doi: 10.1162/netn_a_00042
   title: Catecholaminergic manipulation alters dynamic network topology across cognitive states
@@ -7787,7 +7788,7 @@ publications:
     pmid: '28230846'
     pmcid: PMC5685169
   links: {}
-  oa_url: https://doi.org/10.1101/054262
+  oa_url: https://ora.ox.ac.uk/objects/uuid:c91df04f-0267-439c-a02d-c6c1356f9175/files/mcac7c124ebae8bd1c3255669448044bf
   citation: Nichols TE, Das S, Eickhoff SB, Evans AC, Glatard T, Hanke M, Kriegeskorte N, Milham MP, Poldrack RA, Poline JB, Proal E, Thirion B, Van Essen DC, White T, Yeo BTT. [Best practices in data analysis and sharing in neuroimaging using MRI](https://doi.org/10.1038/nn.4500). Nature Neuroscience, *20*, 299-303.
 - doi: 10.1038/541156a
   title: 'Neuroscience: The risks of reading the brain'
@@ -7863,7 +7864,7 @@ publications:
     - type: OSF
       url: https://osf.io/spr9a
       title: ''
-  oa_url: https://doi.org/10.1038/nrn.2016.167
+  oa_url: https://research-information.bris.ac.uk/en/publications/05ad20ab-622c-4c1c-9e7d-cafae3b1772a
   citation: 'Poldrack RA, Baker CI, Durnez J, Gorgolewski KJ, Matthews PM, Munafò MR, Nichols TE, Poline JB, Vul E, Yarkoni T. [Scanning the horizon: towards transparent and reproducible neuroimaging research](https://doi.org/10.1038/nrn.2016.167). Nature Reviews Neuroscience, *18*, 115-126.'
 - doi: 10.1016/j.neuroimage.2015.05.073
   title: 'OpenfMRI: Open sharing of task fMRI data'
@@ -9207,7 +9208,7 @@ publications:
     pmid: '24162516'
     pmcid: PMC4133665
   links: {}
-  oa_url: https://doi.org/10.1093/schbul/sbt147
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/4133665
   citation: Wagshal D, Knowlton BJ, Suthana NA, Cohen JR, Poldrack RA, Bookheimer SY, Bilder RM, Asarnow RF. [Evidence for Corticostriatal Dysfunction During Cognitive Skill Learning in Adolescent Siblings of Patients With Childhood-Onset Schizophrenia](https://doi.org/10.1093/schbul/sbt147). Schizophrenia Bulletin, *40*, 1030-1039.
 - doi: 10.1162/jocn_a_00567
   title: 'Decomposing Decision Components in the Stop-signal Task: A Model-based Approach to Individual Differences in Inhibitory Control'
@@ -9924,7 +9925,7 @@ publications:
     pmid: '21270772'
     pmcid: PMC3077266
   links: {}
-  oa_url: https://doi.org/10.1038/npp.2010.235
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3077266/
   citation: Galván A, Poldrack RA, Baker CM, McGlennen KM, London ED. [Neural Correlates of Response Inhibition and Cigarette Smoking in Late Adolescence](https://doi.org/10.1038/npp.2010.235). Neuropsychopharmacology, *36*, 970-978.
 - doi: 10.1038/npp.2010.233
   title: Effect of Modafinil on Learning and Task-Related Brain Activity in Methamphetamine-Dependent and Healthy Individuals
@@ -10227,7 +10228,7 @@ publications:
 - doi: 10.3389/fnhum.2010.00047
   title: Decoding developmental differences and individual variability in response inhibition through predictive analyses across individuals
   year: 2010
-  publication_date: null
+  publication_date: '2010-01-01'
   publication_name: Frontiers in Human Neuroscience
   publication_type: journal-article
   is_preprint: false
@@ -10245,7 +10246,7 @@ publications:
     pmid: '20661296'
     pmcid: PMC2906202
   links: {}
-  oa_url: null
+  oa_url: https://doi.org/10.3389/fnhum.2010.00047
   citation: Cohen JR, Asarnow RF, Sabb FW, Bilder RM, Bookheimer SY, Knowlton BJ, Poldrack RA. [Decoding developmental differences and individual variability in response inhibition through predictive analyses across individuals](https://doi.org/10.3389/fnhum.2010.00047). Frontiers in Human Neuroscience, *4*, 47.
 - doi: 10.1016/j.neuroimage.2010.06.062
   title: Engagement of large-scale networks is related to individual differences in inhibitory control
@@ -10328,7 +10329,7 @@ publications:
     pmid: '19915091'
     pmcid: PMC2901019
   links: {}
-  oa_url: https://doi.org/10.1093/cercor/bhp247
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2901019/
   citation: Ghahremani DG, Monterosso J, Jentsch JD, Bilder RM, Poldrack RA. [Neural Components Underlying Behavioral Flexibility in Human Reversal Learning](https://doi.org/10.1093/cercor/bhp247). Cerebral Cortex, *20*, 1843-1852.
 - doi: 10.1523/jneurosci.1096-10.2010
   title: Inhibitory Motor Control in Response Stopping and Response Switching
