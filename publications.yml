@@ -643,6 +643,25 @@ publications:
   links: {}
   oa_url: https://doi.org/10.1371/journal.pcbi.1014428
   citation: Bridgeford EW, Campbell ID, Chen Z, Lin Z, Ritz H, Vandekerckhove J, Poldrack RA. [Twelve quick tips for AI-assisted coding in science.](https://doi.org/10.1371/journal.pcbi.1014428) PLoS Comput Biol, *22*, e1014428.
+- doi: 10.1038/s41593-026-02495-7
+  title: How causal perspectives can inform neuroscience data analysis
+  year: 2026
+  publication_date: null
+  publication_name: Nature neuroscience
+  publication_type: journal-article
+  is_preprint: false
+  volume: '29'
+  page_range: 2901-2912
+  authors:
+  - name: Bridgeford, Eric W
+  - name: Caffo, Brian
+  - name: Mathur, Maya B
+  - name: Poldrack, Russell A
+  identifiers:
+    pmid: '43120071'
+  links: {}
+  oa_url: null
+  citation: Bridgeford EW, Caffo B, Mathur MB, Poldrack RA. [How causal perspectives can inform neuroscience data analysis](https://doi.org/10.1038/s41593-026-02495-7). Nature neuroscience, *29*, 2901-2912.
 - doi: 10.1016/j.cmet.2026.10.018
   title: Repeated sugar exposure reshapes cue-potentiated motivation without a detectable change in explicit valuation
   year: 2026
@@ -807,6 +826,23 @@ publications:
   links: {}
   oa_url: https://doi.org/10.1101/2024.10.21.619532
   citation: Hagen MP, Provins C, MacNicol E, Li JK, Gomez T, Garcia M, Seeley SH, Legarreta JH, Norgaard M, Bissett PG, Poldrack RA, Rokem A, Esteban O. [Quality assessment and control of unprocessed anatomical, functional and diffusion MRI of the human brain using MRIQC.](https://doi.org/10.1038/s41596-026-01352-y) Nat Protoc, *21*, 4606-4634.
+- doi: 10.31234/f8cnw
+  title: Generating and Sharing Synthetic Neuroimaging Data - Ethical, Legal, and Technical Considerations
+  year: 2026
+  publication_date: '2026-12-04'
+  publication_name: null
+  publication_type: preprint
+  is_preprint: true
+  volume: null
+  page_range: null
+  authors:
+  - name: Jwa, Anita
+  - name: Eklund, Anders
+  - name: Poldrack, Russell A.
+  identifiers: {}
+  links: {}
+  oa_url: https://doi.org/10.31234/f8cnw_v1
+  citation: Jwa A, Eklund A, Poldrack RA. [Generating and Sharing Synthetic Neuroimaging Data - Ethical, Legal, and Technical Considerations](https://doi.org/10.31234/f8cnw).
 - doi: 10.1162/imag.a.1144
   title: Assessing metadata privacy in neuroimaging.
   year: 2026
