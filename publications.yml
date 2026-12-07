@@ -650,8 +650,8 @@ publications:
   publication_name: Cell Metabolism
   publication_type: journal-article
   is_preprint: false
-  volume: null
-  page_range: null
+  volume: '38'
+  page_range: 2397-2406.e8
   authors:
   - name: Burger, Kyle S.
   - name: Shearrer, Grace E.
@@ -666,7 +666,7 @@ publications:
     pmcid: PMC13782753
   links: {}
   oa_url: https://doi.org/10.1016/j.cmet.2026.10.018
-  citation: Burger KS, Shearrer GE, Papantoni A, Sadler JR, Mumford J, Small DM, Poldrack RA, Finn ES. [Repeated sugar exposure reshapes cue-potentiated motivation without a detectable change in explicit valuation](https://doi.org/10.1016/j.cmet.2026.10.018). Cell Metabolism.
+  citation: Burger KS, Shearrer GE, Papantoni A, Sadler JR, Mumford J, Small DM, Poldrack RA, Finn ES. [Repeated sugar exposure reshapes cue-potentiated motivation without a detectable change in explicit valuation](https://doi.org/10.1016/j.cmet.2026.10.018). Cell Metabolism, *38*, 2397-2406.e8.
 - doi: 10.48550/arxiv.2608.19902
   title: 'Bringing analytic rigor to agentic AI for science: The Brain Researcher platform for neuroimaging data analysis'
   year: 2026
@@ -805,7 +805,7 @@ publications:
     pmid: '42115402'
     pmcid: PMC11526949
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/11526949
+  oa_url: https://doi.org/10.1101/2024.10.21.619532
   citation: Hagen MP, Provins C, MacNicol E, Li JK, Gomez T, Garcia M, Seeley SH, Legarreta JH, Norgaard M, Bissett PG, Poldrack RA, Rokem A, Esteban O. [Quality assessment and control of unprocessed anatomical, functional and diffusion MRI of the human brain using MRIQC.](https://doi.org/10.1038/s41596-026-01352-y) Nat Protoc, *21*, 4606-4634.
 - doi: 10.1162/imag.a.1144
   title: Assessing metadata privacy in neuroimaging.
@@ -948,7 +948,7 @@ publications:
   - name: Poldrack, Russell A.
   identifiers: {}
   links: {}
-  oa_url: null
+  oa_url: https://philpapers.org/rec/POLUPA
   citation: Poldrack RA. [Understanding, prediction, and compression](https://doi.org/10.1007/s11229-026-05801-9). Synthese, *208*, 167.
 - doi: 10.1038/s41597-026-06869-1
   title: 'Individual Brain Charting: fifth release of high-resolution fMRI data for cognitive mapping.'
@@ -5586,7 +5586,7 @@ publications:
     pmid: '30606277'
     pmcid: PMC7086288
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/7086288
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7086288/
   citation: Mollon J, Mathias SR, Knowles EEM, Rodrigue A, Koenis MMG, Pearlson GD, Reichenberg A, Barrett J, Denbow D, Aberizk K, Zatony M, Poldrack RA, Blangero J, Glahn DC. [Cognitive impairment from early to middle adulthood in patients with affective and nonaffective psychotic disorders](https://doi.org/10.1017/s0033291718003938). Psychological Medicine, *50*, 48-57.
 - doi: 10.1001/jamapsychiatry.2019.3671
   title: Establishment of Best Practices for Evidence for Prediction
@@ -5748,7 +5748,7 @@ publications:
     - type: Data
       url: https://openneuro.org/datasets/ds001167/versions/00002
       title: ''
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/6289638
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6289638/
   citation: Aridan N, Malecek NJ, Poldrack RA, Schonberg T. [Neural correlates of effort-based valuation with prospective choices](https://doi.org/10.1016/j.neuroimage.2018.10.051). NeuroImage, *185*, 446-454.
 - doi: 10.1038/s41597-019-0113-7
   title: fMRI data of mixed gambles from the Neuroimaging Analysis Replication and Prediction Study
@@ -6105,7 +6105,7 @@ publications:
     pmid: '30532080'
     pmcid: PMC6319393
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/6319393
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6319393/
   citation: 'Esteban O, Markiewicz CJ, Blair RW, Moodie CA, Isik AI, Erramuzpe A, Kent JD, Goncalves M, DuPre E, Snyder M, Oya H, Ghosh SS, Wright J, Durnez J, Poldrack RA, Gorgolewski KJ. [fMRIPrep: a robust preprocessing pipeline for functional MRI](https://doi.org/10.1038/s41592-018-0235-4). Nature Methods, *16*, 111-116.'
 - doi: 10.1016/j.biopsych.2019.06.013
   title: Somatosensory-Motor Dysconnectivity Spans Multiple Transdiagnostic Dimensions of Psychopathology
@@ -6918,7 +6918,7 @@ publications:
     - type: OSF
       url: https://osf.io/amxpv
       title: ''
-  oa_url: http://europepmc.org/pmc/articles/PMC5801197
+  oa_url: https://europepmc.org/articles/PMC5801197
   citation: Eisenberg IW, Bissett PG, Canning JR, Dallery J, Enkavi AZ, Whitfield-Gabrieli S, Gonzalez O, Green AI, Greene MA, Kiernan M, ..., Poldrack RA. [Applying novel technologies and methods to inform the ontology of self-regulation](https://doi.org/10.1016/j.brat.2017.09.014). Behaviour Research and Therapy, *101*, 46-57.
 - doi: 10.1007/978-3-030-01364-6_21
   title: Improving Out-of-Sample Prediction of Quality of MRIQC
@@ -7062,7 +7062,7 @@ publications:
     pmid: '28843437'
     pmcid: PMC5825248
   links: {}
-  oa_url: http://europepmc.org/pmc/articles/PMC5825248
+  oa_url: https://europepmc.org/articles/PMC5825248
   citation: Mathias SR, Knowles EEM, Barrett J, Beetham T, Leach O, Buccheri S, Aberizk K, Blangero J, Poldrack RA, Glahn DC. [Deficits in visual working-memory capacity and general cognition in African Americans with psychosis](https://doi.org/10.1016/j.schres.2017.08.015). Schizophrenia Research, *193*, 100-106.
 - doi: 10.1016/j.tics.2018.02.008
   title: 'Cognitive Computational Neuroscience: A New Conference for an Emerging Discipline'
@@ -7439,7 +7439,7 @@ publications:
     pmid: '27677231'
     pmcid: PMC5365383
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/5365383
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5365383/
   citation: Bakkour A, Lewis-Peacock JA, Poldrack RA, Schonberg T. [Neural mechanisms of cue-approach training](https://doi.org/10.1016/j.neuroimage.2016.09.059). NeuroImage, *151*, 92-104.
 - doi: 10.1038/s41598-017-05691-5
   title: Common Brain Structure Findings Across Children with Varied Reading Disability Profiles
@@ -7780,7 +7780,7 @@ publications:
     pmid: '28062652'
     pmcid: PMC5472152
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/5472152
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5472152/
   citation: Mathias SR, Knowles EEM, Barrett J, Leach O, Buccheri S, Beetham T, Blangero J, Poldrack RA, Glahn DC. [The Processing-Speed Impairment in Psychosis Is More Than Just Accelerated Aging](https://doi.org/10.1093/schbul/sbw168). Schizophrenia Bulletin, *43*, 814-823.
 - doi: 10.1038/nn.4500
   title: Best practices in data analysis and sharing in neuroimaging using MRI
@@ -8276,7 +8276,7 @@ publications:
     pmid: '27744290'
     pmcid: PMC6075600
   links: {}
-  oa_url: http://europepmc.org/pmc/articles/PMC6075600
+  oa_url: https://europepmc.org/articles/PMC6075600
   citation: Hodgson K, Poldrack RA, Curran JE, Knowles EE, Mathias S, Göring HHH, Yao N, Olvera RL, Fox PT, Almasy L, Duggirala R, Barch DM, Blangero J, Glahn DC. [Shared Genetic Factors Influence Head Motion During MRI and Body Mass Index](https://doi.org/10.1093/cercor/bhw321). Cerebral Cortex, *27*, 5539-5546.
 - doi: 10.1007/s00221-016-4709-2
   title: 'Putting the brakes on the brakes: negative emotion disrupts cognitive control network functioning and alters subsequent stopping ability'
@@ -8347,7 +8347,7 @@ publications:
     pmid: '26393866'
     pmcid: PMC4701616
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/4701616
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4701616/
   citation: 'Poldrack RA, Yarkoni T. [From Brain Maps to Cognitive Ontologies: Informatics and the Search for Mental Structure](https://doi.org/10.1146/annurev-psych-122414-033729). Annual Review of Psychology, *67*, 587-612.'
 - doi: 10.26913/70302016.0109.0006
   title: 'Atlas poznawczy: W stronę fundamentów wiedzy w neurokognitywistyce'
@@ -9026,7 +9026,7 @@ publications:
     - type: Data
       url: https://openneuro.org/datasets/ds000030/versions/1.0.0
       title: ''
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/3932884
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3932884/
   citation: Helfinstein SM, Schonberg T, Congdon E, Karlsgodt KH, Mumford JA, Sabb FW, Cannon TD, London ED, Bilder RM, Poldrack RA. [Predicting risky choices from brain activity patterns](https://doi.org/10.1073/pnas.1321728111). Proceedings of the National Academy of Sciences of the United States of America, *111*, 2470-2475.
 - doi: 10.3389/fnhum.2014.00339
   title: The neural basis of task switching changes with skill acquisition
@@ -9207,7 +9207,7 @@ publications:
     pmid: '24359887'
     pmcid: PMC4191851
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/4191851
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4191851/
   citation: Wagshal D, Knowlton BJ, Cohen JR, Poldrack RA, Bookheimer SY, Bilder RM, Asarnow RF. [Impaired automatization of a cognitive skill in first-degree relatives of patients with schizophrenia](https://doi.org/10.1016/j.psychres.2013.11.024). Psychiatry Research, *215*, 294-299.
 - doi: 10.1093/schbul/sbt147
   title: Evidence for Corticostriatal Dysfunction During Cognitive Skill Learning in Adolescent Siblings of Patients With Childhood-Onset Schizophrenia
@@ -9231,7 +9231,7 @@ publications:
     pmid: '24162516'
     pmcid: PMC4133665
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/4133665
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4133665/
   citation: Wagshal D, Knowlton BJ, Suthana NA, Cohen JR, Poldrack RA, Bookheimer SY, Bilder RM, Asarnow RF. [Evidence for Corticostriatal Dysfunction During Cognitive Skill Learning in Adolescent Siblings of Patients With Childhood-Onset Schizophrenia](https://doi.org/10.1093/schbul/sbt147). Schizophrenia Bulletin, *40*, 1030-1039.
 - doi: 10.1162/jocn_a_00567
   title: 'Decomposing Decision Components in the Stop-signal Task: A Model-based Approach to Individual Differences in Inhibitory Control'
@@ -9261,7 +9261,7 @@ publications:
     - type: Data
       url: https://openneuro.org/datasets/ds000030/versions/1.0.0
       title: ''
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/4119005
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4119005/
   citation: 'White CN, Congdon E, Mumford JA, Karlsgodt KH, Sabb FW, Freimer NB, London ED, Cannon TD, Bilder RM, Poldrack RA. [Decomposing Decision Components in the Stop-signal Task: A Model-based Approach to Individual Differences in Inhibitory Control](https://doi.org/10.1162/jocn_a_00567). Journal of Cognitive Neuroscience, *26*, 1601-1614.'
 - doi: 10.1037/a0034851
   title: Decomposing bias in different types of simple decisions.
@@ -9403,7 +9403,7 @@ publications:
     pmid: '23644912'
     pmcid: PMC3758460
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/3758460
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3758460/
   citation: Galván A, Schonberg T, Mumford J, Kohno M, Poldrack RA, London ED. [Greater risk sensitivity of dorsolateral prefrontal cortex in young smokers than in nonsmokers](https://doi.org/10.1007/s00213-013-3113-x). Psychopharmacology, *229*, 345-355.
 - doi: null
   title: 'BIG & QUIC: Sparse inverse covariance estimation for a million variables'
@@ -9603,7 +9603,7 @@ publications:
     pmid: '22091877'
     pmcid: PMC3291799
   links: {}
-  oa_url: https://doi.org/10.1111/j.1530-0277.2011.01635.x
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3291799/
   citation: 'Courtney KE, Arellano R, Barkley-Levenson E, Gálvan A, Poldrack RA, Mackillop J, David Jentsch J, Ray LA. [The Relationship Between Measures of Impulsivity and Alcohol Misuse: An Integrative Structural Equation Modeling Approach](https://doi.org/10.1111/j.1530-0277.2011.01635.x). Alcoholism: Clinical and Experimental Research, *36*, 923-931.'
 - doi: 10.1523/jneurosci.4284-11.2012
   title: Striatal Dopamine D<sub>2</sub>/D<sub>3</sub>Receptors Mediate Response Inhibition and Related Activity in Frontostriatal Neural Circuitry in Humans
@@ -9685,7 +9685,7 @@ publications:
     pmid: '21924359'
     pmcid: PMC3251697
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/3251697
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3251697/
   citation: Mumford JA, Turner BO, Ashby FG, Poldrack RA. [Deconvolving BOLD activation in event-related designs for multivoxel pattern classification analyses](https://doi.org/10.1016/j.neuroimage.2011.08.076). NeuroImage, *59*, 2636-2643.
 - doi: 10.1371/journal.pcbi.1002707
   title: Discovering Relations Between Mind, Brain, and Mental Disorders Using Topic Mapping
@@ -9728,7 +9728,7 @@ publications:
     pmid: '21856431'
     pmcid: PMC4131441
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/4131441
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4131441/
   citation: Poldrack RA. [The future of fMRI in cognitive neuroscience](https://doi.org/10.1016/j.neuroimage.2011.08.007). NeuroImage, *62*, 1216-1220.
 - doi: 10.3389/fninf.2012.00009
   title: Data sharing in neuroimaging research
@@ -9839,7 +9839,7 @@ publications:
     pmid: '22659443'
     pmcid: PMC3408801
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/3408801
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3408801/
   citation: Turner BO, Mumford JA, Poldrack RA, Ashby FG. [Spatiotemporal activity estimation for multivoxel pattern analysis with rapid event-related designs](https://doi.org/10.1016/j.neuroimage.2012.05.057). NeuroImage, *62*, 1429-1438.
 - doi: 10.1016/j.psychres.2012.06.009
   title: Deficits in probabilistic classification learning and liability for schizophrenia
@@ -10108,7 +10108,7 @@ publications:
     pmid: '21130018'
     pmcid: PMC3014440
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/3014440
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3014440/
   citation: 'Schonberg T, Fox CR, Poldrack RA. [Mind the gap: bridging economic and naturalistic risk-taking with cognitive neuroscience](https://doi.org/10.1016/j.tics.2010.10.002). Trends in Cognitive Sciences, *15*, 11-19.'
 - doi: 10.1016/j.clinph.2010.12.049
   title: Functional imaging of sleep vertex sharp transients
@@ -10469,7 +10469,7 @@ publications:
     pmid: '25076977'
     pmcid: PMC4112478
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/4112478
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4112478/
   citation: 'Poldrack RA. [Mapping Mental Function to Brain Structure: How Can Cognitive Neuroimaging Succeed?](https://doi.org/10.1177/1745691610388777). Perspectives on Psychological Science, *5*, 753-761.'
 - doi: 10.1002/hbm.21039
   title: Interpreting developmental changes in neuroimaging signals
@@ -10567,7 +10567,7 @@ publications:
     pmid: '21048216'
     pmcid: PMC3065863
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/3065863
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3065863/
   citation: "Scott-Van Zeeland AA, Abrahams BS, Alvarez-Retuerto AI, Sonnenblick LI, Rudie JD, Ghahremani D, Mumford JA, Poldrack RA, Dapretto M, Geschwind DH, Bookheimer SY. [Altered Functional Connectivity in Frontal Lobe Circuits Is Associated with Variation in the Autism Risk Gene\n            <i>CNTNAP2</i>](https://doi.org/10.1126/scitranslmed.3001344). Science Translational Medicine, *2*, 56ra80."
 - doi: 10.1002/aur.122
   title: Reward processing in autism
@@ -10588,7 +10588,7 @@ publications:
     pmid: '20437601'
     pmcid: PMC3076289
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/3076289
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3076289/
   citation: Scott-Van Zeeland AA, Dapretto M, Ghahremani DG, Poldrack RA, Bookheimer SY. [Reward processing in autism](https://doi.org/10.1002/aur.122). Autism Research, *3*, 53-67.
 - doi: 10.1371/journal.pone.0013204
   title: Facilitating Memory for Novel Characters by Reducing Neural Repetition Suppression in the Left Fusiform Cortex
@@ -10707,7 +10707,7 @@ publications:
     pmid: '19011235'
     pmcid: PMC2643948
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/2643948
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2643948/
   citation: 'Barch DM, Braver TS, Carter CS, Poldrack RA, Robbins TW. [CNTRICS final task selection: executive control.](https://doi.org/10.1093/schbul/sbn154) Schizophrenia Bulletin, *35*, 115-135.'
 - doi: 10.1080/13546800902787180
   title: Cognitive ontologies for neuropsychiatric phenomics research.
@@ -12161,7 +12161,7 @@ publications:
     pmid: '14568509'
     pmcid: PMC3230827
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/3230827
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3230827/
   citation: 'Sperling R, Chua E, Cocchiarella A, Rand-Giovannetti E, Poldrack R, Schacter DL, Albert M. [Putting names to faces: successful encoding of associative memories activates the anterior hippocampal formation.](https://doi.org/10.1016/s1053-8119(03)00391-4) NeuroImage, *20*, 1400-1410.'
 - doi: 10.1073/pnas.0030098100
   title: 'Neural deficits in children with dyslexia ameliorated by behavioral remediation: evidence from functional MRI.'
@@ -12184,7 +12184,7 @@ publications:
     pmid: '12604786'
     pmcid: PMC151431
   links: {}
-  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/151431
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC151431/
   citation: 'Temple E, Deutsch GK, Poldrack RA, Miller SL, Tallal P, Merzenich MM, Gabrieli JDE. [Neural deficits in children with dyslexia ameliorated by behavioral remediation: evidence from functional MRI.](https://doi.org/10.1073/pnas.0030098100) Proceedings of the National Academy of Sciences of the United States of America, *100*, 2860-2865.'
 - doi: null
   title: Modeling of the Hemodynamic Response Function for Event Related Motor and Visual Stimuli as Measured by Near Infrared Spectroscopy
@@ -12405,7 +12405,7 @@ publications:
     pmid: '11248106'
     pmcid: PMC30681
   links: {}
-  oa_url: http://europepmc.org/pmc/articles/PMC30681
+  oa_url: https://europepmc.org/articles/PMC30681
   citation: 'Vuilleumier P, Sagiv N, Hazeltine E, Poldrack RA, Swick D, Rafal RD, Gabrieli JDE. [Neural fate of seen and unseen faces in visuospatial neglect: a combined event-related functional MRI and event-related potential study.](https://doi.org/10.1073/pnas.051436898) Proceedings of the National Academy of Sciences of the United States of America, *98*, 3495-3500.'
 - doi: 10.1016/s0896-6273(01)00359-2
   title: 'Recovering meaning: left prefrontal cortex guides controlled semantic retrieval.'
@@ -12543,7 +12543,7 @@ publications:
     pmid: '11095716'
     pmcid: PMC17674
   links: {}
-  oa_url: http://europepmc.org/pmc/articles/PMC17674
+  oa_url: https://europepmc.org/articles/PMC17674
   citation: 'Temple E, Poldrack RA, Protopapas A, Nagarajan S, Salz T, Tallal P, Merzenich MM, Gabrieli JDE. [Disruption of the neural response to rapid acoustic stimuli in dyslexia: evidence from functional MRI.](https://doi.org/10.1073/pnas.240461697) Proceedings of the National Academy of Sciences of the United States of America, *97*, 13907-13912.'
 - doi: null
   title: Functional neuroimaging of word processing in normal and dyslexic readers.
