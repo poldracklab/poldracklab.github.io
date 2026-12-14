@@ -5131,7 +5131,7 @@ publications:
   - name: Poldrack, Russell A.
   identifiers: {}
   links: {}
-  oa_url: null
+  oa_url: https://doi.org/10.31234/osf.io/hf5ne
   citation: 'Poldrack RA. [Diving into the deep end: a personal reflection on the MyConnectome study](https://doi.org/10.1016/j.cobeha.2020.10.008). Current Opinion in Behavioral Sciences, *40*, 1-4.'
 - doi: 10.1007/s11229-020-02793-y
   title: The physics of representation
@@ -12299,7 +12299,7 @@ publications:
 - doi: 10.1093/brain/124.9.1841
   title: Material-specific lateralization in the medial temporal lobe and prefrontal cortex during memory encoding.
   year: 2001
-  publication_date: null
+  publication_date: '2001-09-01'
   publication_name: Brain
   publication_type: journal-article
   is_preprint: false
